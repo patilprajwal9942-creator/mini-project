@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter / X Signup Clone</title>
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-black antialiased">
+    
+    <!-- Main split container -->
+    <div class="grid grid-cols-1 md:grid-cols-2 min-h-screen">
+        
+        <!-- Left Side: Banner Image -->
+        <div class="relative hidden md:block w-full h-full">
+            <img src="Backround_img/back-twitter 1.png" alt="Twitter Background" class="w-full h-full object-cover">
+        </div>
+        
+        <!-- Right Side: Content Form -->
+        <div class="flex flex-col justify-center px-8 py-12 md:px-20 lg:px-32">
+            <!-- Twitter Logo -->
+            <div class="mb-12">
+                <img src="Backround_img/twitter-logo-4 1.png" alt="Twitter Logo" class="h-12 w-auto">
+            </div>
+            
+            
+            <h1 class="text-5xl md:text-4xl font-extrabold tracking-tight mb-12">Happening now</h1>
+            <h2 class="text-2xl font-bold mb-8">Join Twitter today</h2>
+            
+          
+            <div class="max-w-[400px] w-full space-y-4">
+                
+               
+                <button class="w-full flex items-center justify-center gap-3 px-4 py-2.5 border border-gray-300 rounded-full font-medium hover:bg-gray-50 transition cursor-pointer">
+                    <img src="Backround_img/google-icon 1.png" alt="Google" class="w-5 h-5">
+                    <span class="text-sm text-gray-700"><b>Sign up with Google</b></span>
+                </button>
+                
+                
+                <button class="w-full flex items-center justify-center gap-3 px-4 py-2.5 border border-gray-300 rounded-full font-bold hover:bg-gray-50 transition cursor-pointer">
+                    <img src="Backround_img/logo-apple 1.png" alt="Apple" class="w-5 h-5">
+                    <span class="text-sm">Sign up with Apple</span>
+                </button>
+                
+               
+                <div class="flex items-center my-4">
+                    <div class="flex-grow border-t border-gray-200"></div>
+                    <div class="flex-grow border-t border-gray-200"></div>
+                </div>
+                
+                
+                <button class="w-full flex items-center justify-center px-4 py-2.5 border border-gray-300 rounded-full font-bold hover:bg-gray-50 transition cursor-pointer text-sm">
+                    Sign up with phone  email
+                </button>
+                
+               
+                <p class="text-xs text-gray-500 mt-6 leading-relaxed">
+                    By signing up, you agree to the <a href="#" class="text-blue-500 hover:underline">Terms of Service</a> and <a href="#" class="text-blue-500 hover:underline">Privacy Policy</a>, including <a href="#" class="text-blue-500 hover:underline">Cookie Use</a>.
+                </p>
+
+                <p>Already have an account? <a class="text-blue-500" href="login.html">Login in</a></p>
+                
+            </div>
+        </div>
+        
+    </div>
+
+</body>
+</html>

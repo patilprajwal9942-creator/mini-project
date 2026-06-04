@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white flex items-center justify-center min-h-screen p-4">
+
+    
+    <div class="w-full max-w-[450px] flex flex-col gap-6">
+        
+        
+        <div class="flex justify-start">
+            
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter Logo" class="w-10 h-10">
+        </div>
+        
+        <!-- Heading -->
+        <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">Log in to Twitter</h1>
+        
+        
+        <form action="" method="POST" class="flex flex-col gap-4">
+            
+            
+            <div class="border border-gray-300 rounded-md p-3 focus-within:border-sky-500 focus-within:ring-1 focus-within:ring-sky-500">
+                <label class="block text-xs text-gray-500">Phone, email, or username</label>
+                <input type="text" required class="w-full bg-transparent outline-none text-base pt-1 text-gray-900">
+            </div>
+            
+            
+            <div class="border border-gray-300 rounded-md p-3 focus-within:border-sky-500 focus-within:ring-1 focus-within:ring-sky-500">
+                <label class="block text-xs text-gray-500">Password</label>
+                <input type="password" required class="w-full bg-transparent outline-none text-base pt-1 text-gray-900">
+            </div>
+
+            <!-- Log In Button -->
+            <button type="submit" class="w-full bg-[#0acece] hover:bg-[#09b5b5] text-white font-bold py-3 px-4 rounded-full transition duration-200 mt-2 cursor-pointer">
+                Log in
+            </button>
+            
+        </form>
+
+        <!-- Footer Links -->
+        <div class="flex flex-col gap-3 text-center mt-2">
+            <a href="#" class="text-sm text-sky-500 hover:underline">Forgot password?</a>
+            <p class="text-sm text-gray-600">
+                Don't have an account? <a href="#" class="text-sky-500 hover:underline">Sign up to Twitter</a>
+            </p>
+        </div>
+
+    </div>
+    
+</body>
+</html>

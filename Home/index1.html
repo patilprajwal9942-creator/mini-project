@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitter Clone</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+</head>
+<body class="bg-white">
+
+<div class="max-w-7xl mx-auto flex">
+
+    <!-- Left Sidebar -->
+    <aside class="w-72 h-screen border-r px-4 py-2 flex flex-col justify-between sticky top-0">
+
+        <div>
+            <i class="fa-brands fa-twitter text-blue-500 text-3xl mb-8"></i>
+
+            <nav class="space-y-6">
+                <a href="#" class="flex items-center gap-4 font-bold">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-solid fa-hashtag"></i>
+                    Explore
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-regular fa-bell"></i>
+                    Notifications
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-regular fa-envelope"></i>
+                    Messages
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-regular fa-bookmark"></i>
+                    Bookmarks
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-regular fa-rectangle-list"></i>
+                    Lists
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-regular fa-user"></i>
+                    Profile
+                </a>
+
+                <a href="#" class="flex items-center gap-4">
+                    <i class="fa-solid fa-ellipsis"></i>
+                    More
+                </a>
+            </nav>
+
+            <button class="w-full bg-blue-500 text-white py-3 rounded-full font-bold mt-8">
+                Tweet
+            </button>
+        </div>
+
+        <!-- Profile -->
+        <div class="flex items-center justify-between py-4">
+            <div class="flex items-center gap-3">
+                <img
+                    src="https://i.pravatar.cc/40"
+                    alt=""
+                    class="w-10 h-10 rounded-full"
+                />
+                <div>
+                    <h4 class="font-semibold text-sm">Bobur</h4>
+                    <p class="text-gray-500 text-xs">@bobur_mavlonov</p>
+                </div>
+            </div>
+
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+    </aside>
+
+    <!-- Center Feed -->
+    <main class="flex-1 border-r min-h-screen">
+
+        <!-- Header -->
+        <div class="sticky top-0 bg-white border-b px-5 py-4">
+            <h2 class="font-bold text-xl">Home</h2>
+        </div>
+
+        <!-- Tweet Box -->
+        <div class="border-b p-5 flex gap-4">
+            <img
+                src="https://i.pravatar.cc/50"
+                class="w-12 h-12 rounded-full"
+            />
+
+            <div class="flex-1">
+                <input
+                    type="text"
+                    placeholder="What's happening"
+                    class="w-full outline-none text-xl"
+                />
+
+                <div class="flex justify-between items-center mt-4">
+                    <div class="flex gap-4 text-blue-500">
+                        <i class="fa-regular fa-image"></i>
+                        <i class="fa-regular fa-face-smile"></i>
+                        <i class="fa-regular fa-calendar"></i>
+                    </div>
+
+                    <button class="bg-blue-500 text-white px-6 py-2 rounded-full">
+                        Tweet
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 1 -->
+        <div class="p-5 border-b">
+            <div class="flex gap-3">
+                <img
+                    src="https://i.pravatar.cc/45?img=1"
+                    class="w-12 h-12 rounded-full"
+                />
+
+                <div class="flex-1">
+                    <div class="flex justify-between">
+                        <div>
+                            <span class="font-bold">Designsta</span>
+                            <span class="text-gray-500">@inner · 25m</span>
+                        </div>
+
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+
+                    <p class="mt-1">
+                        Twitterdagi ayol-erkak qarama-qarshiliklardan
+                        o'zinglar zerikmadinglarmi?
+                    </p>
+
+                    <div class="flex justify-between mt-4 text-gray-500">
+                        <span><i class="fa-regular fa-comment"></i> 10</span>
+                        <span><i class="fa-solid fa-retweet"></i> 1</span>
+                        <span><i class="fa-regular fa-heart"></i> 8</span>
+                        <span><i class="fa-solid fa-share"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="p-5 border-b">
+            <div class="flex gap-3">
+                <img
+                    src="https://i.pravatar.cc/45?img=2"
+                    class="w-12 h-12 rounded-full"
+                />
+
+                <div class="flex-1">
+                    <div class="flex justify-between">
+                        <div>
+                            <span class="font-bold">cloudexhibition</span>
+                            <span class="text-gray-500">@Rajlahoti · 22m</span>
+                        </div>
+
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+
+                    <p class="mt-2">
+                        YPIP dasturining bu yilgi sezoni ham o'z nihoyasiga
+                        yetmoqda.
+                    </p>
+
+                    <div class="flex justify-between mt-4 text-gray-500">
+                        <span><i class="fa-regular fa-comment"></i></span>
+                        <span class="text-green-500">
+                            <i class="fa-solid fa-retweet"></i> 5
+                        </span>
+                        <span class="text-pink-500">
+                            <i class="fa-solid fa-heart"></i> 9
+                        </span>
+                        <span><i class="fa-solid fa-share"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="p-5">
+            <div class="flex gap-3">
+                <img
+                    src="https://i.pravatar.cc/45?img=3"
+                    class="w-12 h-12 rounded-full"
+                />
+
+                <div class="flex-1">
+                    <div class="flex justify-between">
+                        <div>
+                            <span class="font-bold">CreativePhoto</span>
+                            <span class="text-gray-500">@cloudexhibition · 1h</span>
+                        </div>
+
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+
+                    <p class="mt-2">Обедта..... Кечиринглар</p>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947"
+                        class="rounded-2xl mt-4 w-full h-96 object-cover"
+                    />
+
+                    <div class="flex justify-between mt-4 text-gray-500">
+                        <span><i class="fa-regular fa-comment"></i> 10</span>
+                        <span><i class="fa-solid fa-retweet"></i> 1</span>
+                        <span><i class="fa-regular fa-heart"></i> 8</span>
+                        <span><i class="fa-solid fa-share"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="w-96 px-6 py-4 hidden lg:block">
+
+        <!-- Search -->
+        <div class="bg-gray-100 rounded-full px-4 py-3 flex items-center gap-3">
+            <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+
+            <input
+                type="text"
+                placeholder="Search Twitter"
+                class="bg-transparent outline-none w-full"
+            />
+        </div>
+
+        <!-- Trends -->
+        <div class="bg-gray-100 rounded-2xl p-5 mt-5">
+            <h3 class="font-bold text-xl mb-4">
+                Trends for you
+            </h3>
+
+            <div class="space-y-5">
+                <div>
+                    <p class="text-sm text-gray-500">
+                        Trending in Germany
+                    </p>
+                    <h4 class="font-bold">Revolution</h4>
+                    <p class="text-sm text-gray-500">50.4K Tweets</p>
+                </div>
+
+                <div>
+                    <p class="text-sm text-gray-500">
+                        Trending in Germany
+                    </p>
+                    <h4 class="font-bold">Revolution</h4>
+                    <p class="text-sm text-gray-500">50.4K Tweets</p>
+                </div>
+
+                <div>
+                    <p class="text-sm text-gray-500">
+                        Trending in Germany
+                    </p>
+                    <h4 class="font-bold">Revolution</h4>
+                    <p class="text-sm text-gray-500">50.4K Tweets</p>
+                </div>
+            </div>
+
+            <a href="#" class="text-blue-500 block mt-4">
+                Show more
+            </a>
+        </div>
+
+        <!-- Suggestions -->
+        <div class="bg-gray-100 rounded-2xl p-5 mt-5">
+            <h3 class="font-bold text-xl mb-4">
+                You might like
+            </h3>
+
+            <div class="space-y-4">
+
+                <div class="flex justify-between items-center">
+                    <div class="flex gap-3 items-center">
+                        <img
+                            src="https://i.pravatar.cc/40?img=4"
+                            class="rounded-full"
+                        />
+
+                        <div>
+                            <h4 class="font-semibold">Mushtariy</h4>
+                            <p class="text-gray-500 text-sm">
+                                @Mushtar565266
+                            </p>
+                        </div>
+                    </div>
+
+                    <button class="bg-black text-white px-4 py-2 rounded-full">
+                        Follow
+                    </button>
+                </div>
+
+                <div class="flex justify-between items-center">
+                    <div class="flex gap-3 items-center">
+                        <img
+                            src="https://i.pravatar.cc/40?img=5"
+                            class="rounded-full"
+                        />
+
+                        <div>
+                            <h4 class="font-semibold">Shuhratbek</h4>
+                            <p class="text-gray-500 text-sm">
+                                @mrshukhrat
+                            </p>
+                        </div>
+                    </div>
+
+                    <button class="bg-black text-white px-4 py-2 rounded-full">
+                        Follow
+                    </button>
+                </div>
+            </div>
+
+            <a href="#" class="text-blue-500 block mt-4">
+                Show more
+            </a>
+        </div>
+
+    </aside>
+
+</div>
+
+</body>
+</html>
